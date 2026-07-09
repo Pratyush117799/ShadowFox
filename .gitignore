@@ -1,0 +1,13 @@
+# Datasets and large files
+Image Tagging With Tensorflow/dataset/train.7z
+
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.virtualenvs/
+venv/
+.venv/
+env/
+.env
